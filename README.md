@@ -1,16 +1,34 @@
-# new_ai_app
+# About App
 
-A new Flutter project.
+An AI-powered chat app integrated with Google Gemini. Chat naturally using text or voice, and keep your conversations organized with built-in chat history.
 
 ## Getting Started
+ 
+ **Prerequisites**
 
-This project is a starting point for a Flutter application.
+ These are the list of things you need to install these softwares.
+ 
+ * [Fultter](http://flutter.dev/)
+ * [Vs code](https://code.visualstudio.com/)
+ * [Android studio](https://developer.android.com/studio)
+ 
+ ## How to Use 
 
-A few resources to get you started if this is your first Flutter project:
+```
+- Clone this repository:
+$ git clone https://github.com/Deepak391/flutter_ai.git
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Enter in directory:
+$ cd flutter_ai
 
+- For install dependencies:
+$ flutter packages get
+
+- Run the app: 
+$ flutter run 
+```
+
+ 
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
